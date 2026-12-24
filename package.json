@@ -1,0 +1,22 @@
+{
+  "name": "radiohead-back",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.5.4",
+    "graphql": "^16.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "tsx": "^4.19.4",
+    "typescript": "~5.8.3"
+  },
+  "overrides": {
+    "@graphql-tools/utils": "^12.0.2"
+  }
+}
