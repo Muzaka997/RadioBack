@@ -9,6 +9,8 @@ export const typeDefs = `#graphql
   type Song {
     title: String!
     spotifyTrackId: ID!
+    description: String
+    lyrics: String
   }
 
   type Album {
